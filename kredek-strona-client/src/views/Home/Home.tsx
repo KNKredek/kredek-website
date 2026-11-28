@@ -1,18 +1,16 @@
 import './home.scss';
-import CoursesSection from './Sections/CoursesSection';
-import CtaSection from './Sections/CtaSection';
 import HeroSection from './Sections/HeroSection';
-import MissionSection from './Sections/MissionSection';
-import ProjectsSection from './Sections/ProjectsSection';
+import AboutSection from './Sections/AboutSection';
+import CurrentCourse from './Sections/CurretCourse';
+import SocialMediaSection from './Sections/SocialMediaSection';
 
 export default function Home() {
     return (
         <div className="container">
             <HeroSection/>
-            <MissionSection/>
-            <CoursesSection/>
-            <ProjectsSection/>
-            <CtaSection/>
+            <AboutSection/>
+            <CurrentCourse/>
+            <SocialMediaSection/>
         </div>
     )
 }
