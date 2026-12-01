@@ -11,6 +11,11 @@
     padding: 15px 50px;
     z-index: 10000;
     box-shadow: 0px 0px 20px var(--black-op50);
+    // svgs from lucide library have class lucide
+    .lucide {
+        cursor: pointer;
+        stroke: var(--white);
+    }
     .nav-logo {
         img {
             display: block;
@@ -50,12 +55,53 @@
                 transform: translateY(-1px);
             }
         }
+        .menu-button{
+            display: none;
+        }
+    }
+    .navbar-menu{
+        position: fixed;
+        background-color: var(--dark-violet);
+        height: calc(100vh - 128px);
+        top: 0%;
+        width: calc(100vw - 128px);
+        padding: 64px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        transition: left 0.33s ease-in-out;
+        .navbar-menu-links{
+            display: flex;
+            flex-direction: column;
+            font-size: $font-size-2;
+            align-items: center;
+            color: var(--white);
+            gap: 32px;
+            .nav-logo {
+                img {
+                    display: block;
+                    height: 84px;
+                }
+            }
+        }
+        .variant-crayon{
+            outline: 1px solid var(--black);
+        }
     }
 }
 
 @include breakpoint(mobile_large) {
     .navbar {
-        width: calc(100vw - 30px);
-        padding: 15px;
+        width: calc(100vw - 60px);
+        padding: 15px 30px;
+        .nav-links{
+            a {
+                display: none;
+            }
+            .menu-button{
+                display: block;
+            }
+        }
     }
 }
