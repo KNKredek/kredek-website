@@ -4,7 +4,7 @@
 .navbar {
     position: fixed;
     width: calc(100vw - 100px);
-    background-color: var(--secondary);
+    background-color: var(--dark-secondary);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -58,10 +58,20 @@
         .menu-button{
             display: none;
         }
+        .variant-crayon {
+            margin-right: 64px;
+            font-size: $font-size-5;
+            .button-text{
+                background-color: var(--primary);
+                border-top: 12px solid var(--dark-secondary);
+                border-bottom: 12px solid var(--dark-secondary);
+                color: var(--white);
+            }
+        }
     }
     .navbar-menu{
         position: fixed;
-        background-color: var(--dark-violet);
+        background-color: var(--dark-secondary);
         height: calc(100vh - 128px);
         top: 0%;
         width: calc(100vw - 128px);
@@ -71,6 +81,7 @@
         align-items: center;
         justify-content: space-between;
         transition: left 0.33s ease-in-out;
+        z-index: 10;
         .navbar-menu-links{
             display: flex;
             flex-direction: column;

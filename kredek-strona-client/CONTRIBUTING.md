@@ -127,7 +127,7 @@ kredek-website/
   - `@use "@/styles/variables" as *;` – dla `$font-size-*`,
   - `@use "@/styles/breakpoints" as *;` – dla mixina `breakpoint`.
 - **Kolory i fonty bierz ze zmiennych CSS** z `styles/variables.scss`:
-  - kolory: `--primary`, `--secondary`, `--white`, `--black`, `--dark-violet`, `--init-yellow`, `--black-op10/30/50`,
+  - kolory: `--primary`, `--secondary`, `--white`, `--black`, `--dark-secondary`, `--init-yellow`, `--black-op10/30/50`,
   - fonty: `--title-font` (Futura – nagłówki), `--text-font` (Montserrat – tekst), `--init-font` (Franklin).
 - Rozmiary tekstu: `$font-size-1` (4.5rem) … `$font-size-6` (0.8rem). Bazowy `font-size` `html` to 16px, a na `mobile_large` 10px – więc używaj `rem`, żeby skalowało się automatycznie.
 - Zagnieżdżaj selektory zgodnie ze strukturą JSX (blok → `-inner` → elementy).

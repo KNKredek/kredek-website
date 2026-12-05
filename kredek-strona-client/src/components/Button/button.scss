@@ -10,13 +10,13 @@
     height: 50px;
     position: relative;
     width: max-content;
+    font-size: $font-size-3;
     .button-text{
         font-family: var(--title-font);
         background-color: var(--secondary);
         padding: 0px 24px;
-        border-top: 12px solid var(--dark-violet);
-        border-bottom: 12px solid var(--dark-violet);
-        font-size: $font-size-3;
+        border-top: 12px solid var(--dark-secondary);
+        border-bottom: 12px solid var(--dark-secondary);
         color: var(--white);
     }
     svg{
@@ -24,7 +24,7 @@
         left: 100%;
         height: calc(100% + 24px);
         width: 60px;
-        z-index: 10;
+        z-index: 2;
         transform: translate(-8px,0px)rotate(-90deg);
     }
 }

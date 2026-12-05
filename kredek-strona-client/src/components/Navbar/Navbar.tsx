@@ -21,7 +21,7 @@ export default function Navbar() {
                 <Link to="/kursy" 
                     className={`nav-link ${location==='/kursy' && 'nav-active-link'}`}
                     >
-                    Nasze kursy
+                    Wydarzenia
                 </Link>
                 <Link to="/about" 
                     className={`nav-link ${location==='/about' && 'nav-active-link'}`}
