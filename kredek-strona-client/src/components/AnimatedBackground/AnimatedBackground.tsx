@@ -56,7 +56,6 @@ const functionArrayFun = () => {
     const random = Math.random();
     const random2 = Math.random();
     const array: ((x: number) => number)[] = [
-    // Twoje oryginalne
     //(x) => -(Math.pow(x - 200, 2) / (random * 100 + 900)) + (random2 * 2400 - 1200),
     (x) => (random * 1 - 0.5) * x + random2 * 1500 + Math.sin(x / (random2 * 100 + 50)) * 100,
 
@@ -168,6 +167,12 @@ const AnimatedBackground = () => {
             canvasRef.current.height = CANVAS_HEIGHT;
             const ctx = canvasRef.current.getContext("2d");
             let i = -CANVAS_WIDTH/2;
+            const positions:number[] = [];
+            for(let i = -1000; i < 0; i+=7){
+                positions.push(i + Math.random() * 100 - 50);
+                positions.push((i + Math.random() * 100 - 50) * -1);
+            }
+            const initialPositionLength = positions.length
             if(ctx){
                 const strokes:Stroke[] = [];
                 const drawed:number[] = [];
@@ -178,7 +183,12 @@ const AnimatedBackground = () => {
                     }
                     if(i % everyDraw == 0){
                         let width = Math.min(window.innerWidth + 500,CANVAS_WIDTH)
-                        let r = Math.floor(Math.random() * width/5 - width/10) * 5;
+                        let r = positions.length > 0 && Math.random() < positions.length / initialPositionLength ?
+                            positions[positions.length - 1] + 350 :
+                            Math.floor(Math.random() * width/5 - width/10) * 5;
+                        if(positions.length > 0){
+                            positions.pop();
+                        }
                         let tries = 0;
                         while(drawed.includes(r) && tries < 10){
                             r = Math.floor(Math.random() * width/5 - width/10) * 5;
@@ -186,10 +196,11 @@ const AnimatedBackground = () => {
                         }
                         drawed.push(r);
                         const time = Math.random() * 1000 + 1000;
-                        strokes.push(new Stroke(x => (r + (Math.sin(x / 350) * 300)) ,time,true,i % everyDraw == 0,false,colorArray[i % (everyDraw * 8) == 0 ? 1 : 0]));
+                        const color = colorArray[Math.random() < 1 / 8 ? 1 : 0];
+                        strokes.push(new Stroke(x => (r + (Math.sin(x / 350) * 300)) ,time,true,i % everyDraw == 0,false,color));
                     }
                     i++;
-                    if(everyDraw < 32 && Date.now() - initialTime > everyDraw * 2000){
+                    if(everyDraw < 32 && Date.now() - initialTime > everyDraw * 4000){
                         everyDraw *= 2;
                     }
                     requestAnimationFrame(() => {

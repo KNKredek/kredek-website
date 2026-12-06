@@ -20,18 +20,20 @@ export default function AboutSection() {
     return (
         <section className="section about">
             {Wave(false)}
-            <div className="about-inner">
-                <div className="about-image">
-                    <img src={Us} alt="us image" />
-                </div>
-                <div className="about-us">
-                    <h2 className="about-title">
-                        O NAS <Pencil/>
-                    </h2>
-                    <div className="about-text">
-                        <p>Kredek to koło naukowe zrzeszające studentów Politechniki Wrocławskiej pasjonujących się programowaniem aplikacji webowych i mobilnych.</p>
-                        <p>Zajmujemy się przede wszystkim dzieleniem się naszą wiedzą z innymi przez organizowany kurs programowania.</p>
-                        <p>+ do dodania: warsztaty z firmami</p>
+            <div className="about-container">
+                <div className="about-inner">
+                    <div className="about-image">
+                        <img src={Us} alt="us image" />
+                    </div>
+                    <div className="about-us">
+                        <h2 className="about-title">
+                            O NAS <Pencil/>
+                        </h2>
+                        <div className="about-text">
+                            <p>Kredek to koło naukowe zrzeszające studentów Politechniki Wrocławskiej pasjonujących się programowaniem aplikacji webowych i mobilnych.</p>
+                            <p>Zajmujemy się przede wszystkim dzieleniem się naszą wiedzą z innymi przez organizowany kurs programowania.</p>
+                            <p>+ do dodania: warsztaty z firmami</p>
+                        </div>
                     </div>
                 </div>
             </div>

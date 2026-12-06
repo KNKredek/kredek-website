@@ -48,51 +48,56 @@
   z-index: 10;
   overflow: visible;
   background-color: var(--secondary);
-  .about-inner{
-    color: white;
-    display: grid;
-    overflow: visible;
-    grid-template-rows: auto;
-    z-index: 100;
-    grid-template-columns: 1.2fr 1fr;
-    align-items: center;
-    gap: 64px;
-    max-width: 1250px;
-    margin: 0 auto;
-    padding: 32px 16px;
-    .about-image{
-      display: flex;
-      img{
-        width: 100%;
-        border-radius: 16px;
-      }
-    }
-    .about-us{
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
+  .about-container {
+    z-index: 10;
+    position: relative;
+    background-color: var(--secondary);
+    .about-inner {
+      color: white;
+      display: grid;
+      overflow: visible;
+      grid-template-rows: auto;
       z-index: 100;
-      .about-title{
-        font-family: var(--title-font);
-        gap: 12px;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 64px;
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 32px 16px;
+      .about-image{
         display: flex;
-        align-items: center;
-        font-weight: bold;
-        svg{
-          width: 2rem;
-          height: 2rem;
-          stroke: var(--primary);
+        img{
+          width: 100%;
+          border-radius: 16px;
         }
       }
-      .about-text{
-        max-width: 480px;
-        font-family: var(--text-font);
-        line-height: 1.65;
-        color: rgba(255, 255, 255, 0.85);
-        p{
-          margin: 0 0 16px 0;
-          &:last-child{
-            margin-bottom: 0;
+      .about-us{
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        z-index: 100;
+        .about-title{
+          font-family: var(--title-font);
+          gap: 12px;
+          display: flex;
+          align-items: center;
+          font-weight: bold;
+          svg{
+            width: 2rem;
+            height: 2rem;
+            stroke: var(--primary);
+          }
+        }
+        .about-text{
+          max-width: 480px;
+          font-family: var(--text-font);
+          line-height: 1.65;
+          color: rgba(255, 255, 255, 0.85);
+          p{
+            margin: 0 0 16px 0;
+            &:last-child{
+              margin-bottom: 0;
+            }
           }
         }
       }
@@ -136,7 +141,7 @@
   display: flex;
   justify-content: center;
   .current-course-inner{
-    max-width: 1080px;
+    max-width: 1250px;
     min-width: 0px;
     .current-course-title{
       margin-bottom: 8px;
@@ -206,7 +211,7 @@
   display: flex;
   justify-content: center;
   .social-media-inner{
-    width: 1080px;
+    width: 1250px;
     iframe{
       border: unset;
       aspect-ratio: 670 / 504;
