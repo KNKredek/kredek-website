@@ -46,7 +46,7 @@ export default function ContactSection() {
                                 href="https://www.linkedin.com/company/kn-kredek/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="LinkedInn"
+                                aria-label="LinkedIn"
                             >
                                 <img src={Linkedin} alt="" />
                             </a>
@@ -55,7 +55,7 @@ export default function ContactSection() {
                                 href="https://github.com/KNKredek"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="Github"
+                                aria-label="GitHub"
                             >
                                 <img src={Github} alt="" />
                             </a>

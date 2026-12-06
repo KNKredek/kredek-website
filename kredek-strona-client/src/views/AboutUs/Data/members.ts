@@ -39,7 +39,7 @@ export const members: Member[] = [
     },
     {
         firstName: 'Grzegorz',
-        lastName: 'Brzęczyszczykiewicz',
+        lastName: 'Brzęczyszczykiewiczowochrzęszczyżewoszczycki',
         role: 'Vibe Coder',
         github: 'https://github.com',
         linkedin: 'https://linkedin.com',

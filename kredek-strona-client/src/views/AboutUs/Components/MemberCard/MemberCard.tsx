@@ -16,6 +16,12 @@ export default function MemberCard({ member }: MemberCardProps) {
                 className="member-image"
                 src={member.imageUrl || defaultMember}
                 alt={`${member.firstName} ${member.lastName}`}
+                loading="lazy"
+                onError={(event) => {
+                    if (event.currentTarget.getAttribute('src') !== defaultMember) {
+                        event.currentTarget.src = defaultMember;
+                    }
+                }}
             />
 
             <div className="member-info">
