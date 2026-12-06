@@ -2,5 +2,21 @@
 @use "@/styles/breakpoints" as *;
 
 .about-us-page {
-  padding-top: 74px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 2.5rem 5rem;
+
+  .about-section-title {
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+  }
+
+  .about-members-section {
+    margin-bottom: 4rem;
+  }
+
+  @include breakpoint(mobile_large) {
+    padding: 100px 1.25rem 2.5rem;
+  }
 }
