@@ -59,24 +59,8 @@ export default function ContactSection() {
                             </a>
                         </div>
                     </div>
-
-                    {/* Wersja domyślna
-                    <div className="contact-join">
-                        <h3>Dołącz do nas!</h3>
-
-                        <Button
-                            variant="crayon"
-                            className="contact-join-button"
-                            link=''
-                        >
-                            Dołącz do nas
-                        </Button>
-                    </div>
-                    */}
                 </div>
             </div>
-
-            {/* Proponowana przeze mnie wersja */}
 
             <div className="contact-join-banner">
                 <div className="contact-join-content">

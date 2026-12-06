@@ -69,19 +69,6 @@
     }
   }
 
-  /* POPRZEDNI STYL
-  .contact-join {
-    margin-top: 1rem;
-
-    .contact-join-button {
-      margin-top: 1.5rem;
-      margin-right: 60px;
-    }
-  }
-  */
-
-  // PROPONOWANY PRZEZE MNIE STYL
-
   .contact-join-banner {
     display: flex;
     justify-content: space-between;
@@ -127,7 +114,6 @@
       gap: 2rem;
     }
   }
-  // KONIEC PROPOZYCJI
 
     a:focus-visible {
     outline: 2px solid var(--secondary);
@@ -140,7 +126,6 @@
       gap: 3rem;
     }
 
-    // CZESC PROPOZYCJI
     .contact-join-banner {
       padding: 1.5rem;
     }
@@ -155,6 +140,5 @@
         padding-inline: 8px;
       }
     }
-    // KOOUNIEC
   }
 }
