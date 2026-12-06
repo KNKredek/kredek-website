@@ -7,7 +7,6 @@
   max-width: 340px;
   border-radius: 12px;
   overflow: hidden;
-  background-color: var(--secondary);
   color: var(--white);
 
   .member-image {
@@ -28,10 +27,10 @@
     &::before {
       content: "";
       position: absolute;
-      bottom: 100%;
+      bottom: calc(100% - 1px); //powinno dzieki lekkiemu nachodzeniu ogarnac szczeline, idk u mnie jej nie bylo wiec daj znac
       left: 0;
       width: 100%;
-      height: 25px;
+      height: 65px;
       background-color: var(--secondary);
       clip-path: polygon(0 100%, 100% 0, 100% 100%);
       pointer-events: none;
@@ -43,6 +42,7 @@
     font-size: $font-size-4;
     font-weight: 700;
     overflow-wrap: anywhere;
+    line-height: 1.3;
   }
 
   .member-role {

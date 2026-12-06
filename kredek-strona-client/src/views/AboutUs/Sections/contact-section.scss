@@ -15,7 +15,6 @@
   }
 
   h3 {
-  font-size: $font-size-3;
   font-weight: 700;
   }
 
@@ -105,39 +104,15 @@
     }
   }
 
-  //ile liczenia D: ale bylo warto
   .contact-join-button {
-    --secondary: var(--primary);
-    --dark-secondary: color-mix(in srgb, var(--primary) 75%, var(--black));
+    --crayon-color: var(--primary);
+    --crayon-color-dark: var(--dark-primary);
+    --crayon-text-color: var(--black);
 
     --crayon-height: 64px;
     --crayon-border: 12px;
-    --crayon-tip-width: calc(var(--crayon-height) * 1.103); //idk czy to tak dziala ale imo viewbox svg 0 0 281 310 --> 310 / 281 we'll see
 
-    --crayon-overlap: calc(var(--crayon-height) * 0.2);
-
-    height: var(--crayon-height);
     flex-shrink: 0;
-    margin-right: calc(var(--crayon-tip-width) - var(--crayon-overlap));
-
-    .button-text {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-sizing: border-box;
-      height: 100%;
-      border-top-width: var(--crayon-border);
-      border-bottom-width: var(--crayon-border);
-      color: var(--black);
-    }
-
-    svg {
-      width: var(--crayon-height);
-      height: var(--crayon-tip-width);
-      top: 50%;
-      left: calc(100% + var(--crayon-tip-width) / 2 - var(--crayon-overlap));
-      transform: translate(-50%, -50%) rotate(-90deg);
-    }
 
     &:focus-visible {
       outline: 2px solid var(--white);

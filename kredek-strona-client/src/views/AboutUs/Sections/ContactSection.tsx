@@ -1,11 +1,9 @@
 import Facebook from '@/assets/facebook.svg';
 import Linkedin from '@/assets/linkedin.svg';
 import Github from '@/assets/github.svg';
-import CrayonHead from '@/assets/crayon_head_variables.svg?react';
-//import Button from '../../../components/Button/Button';
+import Button from '../../../components/Button/Button';
 import { Mail } from 'lucide-react';
 
-import '@/components/Button/button.scss';
 import './contact-section.scss';
 
 export default function ContactSection() {
@@ -90,16 +88,13 @@ export default function ContactSection() {
                     </p>
                 </div>
 
-                <button
+                <Button
+                    variant="crayon"
+                    className="contact-join-button"
                     type="button"
-                    className="button variant-crayon contact-join-button"
                 >
-                    <span className="button-text">
-                        Dołącz do nas
-                    </span>
-
-                    <CrayonHead />
-                </button>
+                    Dołącz do nas
+                </Button>
             </div>
         </section>
     );
