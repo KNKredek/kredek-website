@@ -18,7 +18,7 @@ export const members: Member[] = [
     {
         firstName: 'Donald',
         lastName: 'Tusk',
-        imageUrl: 'https://pbs.twimg.com/amplify_video_thumb/2128426606997700609/img/7n_L6H2LEGzheS5b.jpg',
+        imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWKf7Z6SPbP-tLHlBCpD5P5ckhl3qqnh8sHTDEzyNUUb42OZxGgo0lcVt5&s=10',
         role: 'Premier RP',
         portfolio: 'https://www.gov.pl/web/premier'
     },
@@ -34,6 +34,7 @@ export const members: Member[] = [
         firstName: 'Genowefa',
         lastName: 'Andegaweńska',
         role: 'Promocja',
+        imageUrl: 'https://thumbs.dreamstime.com/b/smiling-business-woman-isolated-over-white-background-mature-49170992.jpg',
         github: 'https://github.com',
         portfolio: 'https://example.com',
     },

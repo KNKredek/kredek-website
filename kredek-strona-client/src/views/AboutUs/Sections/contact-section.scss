@@ -137,7 +137,8 @@
       font-size: $font-size-5;
 
       .button-text {
-        padding-inline: 8px;
+        padding-inline-start: 16px;
+        padding-inline-end: calc(var(--crayon-overlap) + 16px);
       }
     }
   }
