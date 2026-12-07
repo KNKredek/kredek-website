@@ -140,6 +140,7 @@
   padding: 120px 40px 60px 40px;
   display: flex;
   justify-content: center;
+  background: url("noise.png");
   .current-course-inner{
     max-width: 1250px;
     min-width: 0px;
@@ -210,12 +211,15 @@
   padding: 60px 40px 60px 40px;
   display: flex;
   justify-content: center;
+  background: url("noise.png");
   .social-media-inner{
     width: 1250px;
     iframe{
       border: unset;
-      aspect-ratio: 670 / 504;
       width: 450px;
+      height: 655px;
+      box-shadow: 0px 0px 8px var(--black-op50);
+      border-radius: 10px;
     }
     .posts{
       position: relative;

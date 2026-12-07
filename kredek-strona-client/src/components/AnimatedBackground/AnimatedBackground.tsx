@@ -131,7 +131,6 @@ class Stroke {
             this.finishedDt = time;
 
             ctx.fillStyle = this.color;
-            console.log(positionsToDraw)
 
             for(let i = 0; i < positionsToDraw.length; i++){
                 ctx.beginPath();

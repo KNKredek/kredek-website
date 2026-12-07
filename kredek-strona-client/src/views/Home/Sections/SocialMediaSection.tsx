@@ -6,7 +6,7 @@ export default function SocialMediaSection(){
                 <p>Co u nas nowego?</p>
                 <div className="posts">
                     {POSTS.map(url => (
-                        <iframe src={url} height="670" width="504" title="Osadzona publikacja"></iframe>
+                        <iframe src={url} title="Osadzona publikacja"></iframe>
                     ))}
                 </div>
             </div>
