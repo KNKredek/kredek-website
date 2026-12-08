@@ -1,0 +1,128 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/variables" as *;
+
+.event{
+    padding: 48px;
+    border-radius: 8px;
+    margin: 32px 0px;
+    box-shadow: 0px 0px 16px var(--black-op50);
+    //Wszystkie dzieci mają font typu event
+    & > * {
+        font-family: var(--event-font) !important;
+    }
+    .event-title{
+        margin-bottom: 32px;
+    }
+    .event-description{
+        width: 61.8%;
+    }
+    .tags{
+        display: grid;
+        max-width: 540px;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto;
+        margin-top: 32px;
+        gap: 16px;
+        .tag{
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            .tag-icon{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 50%;
+                width: 24px;
+                height: 24px;
+                padding: 8px;
+                background-color: var(--event-color);
+            }
+        }
+    }
+    .button-container{
+        margin-top: 32px;
+        width: 100%;
+        display: flex;
+        justify-content: end;
+        gap: 32px;
+    }
+}
+
+.event-init{
+    background-image: url("init_bg.png");
+    background-size: auto;
+    background-position: -1700px bottom;
+    color: var(--white);
+    .tags{
+        .tag{
+            .tag-icon{
+                svg{
+                    stroke: var(--black);
+                }
+            }
+        }
+    }
+}
+
+.event-mondays-in-it{
+    background-image: url("data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxNDQwJyBoZWlnaHQ9JzEwMjQnIGZpbGw9J25vbmUnPjxwYXRoIGZpbGw9J3VybCgjYSknIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTS0yMTcuNTggNDc1Ljc1YzkxLjgyLTcyLjAyIDIyNS41Mi0yOS4zOCAzNDEuMi00NC43NEMyNDAgNDE1LjU2IDM3Mi4zMyAzMTUuMTQgNDY2Ljc3IDM4NC45YzEwMi45IDc2LjAyIDQ0Ljc0IDI0Ni43NiA5MC4zMSAzNjYuMzEgMjkuODMgNzguMjQgOTAuNDggMTM2LjE0IDEyOS40OCAyMTAuMjMgNTcuOTIgMTA5Ljk5IDE2OS42NyAyMDguMjMgMTU1LjkgMzMxLjc3LTEzLjUyIDEyMS4yNi0xMDMuNDIgMjY0LjMzLTIyNC4yMyAyODEuMzctMTQxLjk2IDIwLjAzLTIzMi43Mi0yMjAuOTYtMzc0LjA2LTE5Ni45OS0xNTEuNyAyNS43My0xNzIuNjggMzMwLjI0LTMyNS44NSAzMTUuNzItMTI4LjYtMTIuMi0xMTAuOS0yMzAuNzMtMTI4LjE1LTM1OC43Ni0xMi4xNi05MC4xNCA2NS44Ny0xNzYuMjUgNDQuMS0yNjQuNTctMjYuNDItMTA3LjItMTY3LjEyLTE2My40Ni0xNzYuNzItMjczLjQ1LTEwLjE1LTExNi4yOSAzMy4wMS0yNDguNzUgMTI0Ljg3LTMyMC43OVonIGNsaXAtcnVsZT0nZXZlbm9kZCcgc3R5bGU9J29wYWNpdHk6LjE1NCcvPjxwYXRoIGZpbGw9J3VybCgjYiknIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTTExMDMuNDMgMTE1LjQzYzE0Ni40Mi0xOS40NSAyNzUuMzMtMTU1Ljg0IDQxMy41LTEwMy41OSAxODguMDkgNzEuMTMgNDA5IDIxMi42NCA0MDcuMDYgNDEzLjg4LTEuOTQgMjAxLjI1LTI1OS4yOCAyNzguNi00MTQuOTYgNDA1Ljk2LTEzMCAxMDYuMzUtMjQwLjI0IDI5NC4zOS00MDUuNiAyNjUuMy0xNjMuNy0yOC44LTE2MS45My0yNzQuMTItMjg0LjM0LTM4Ni42Ni0xMzQuOTUtMTI0LjA2LTQzNi0xMDEuNDYtNDQ1LjgyLTI4NC42LTkuNjgtMTgwLjM4IDI0Ny40MS0yNDYuMyA0MTMuNTQtMzE2LjkgMTAxLjAxLTQyLjkzIDIwNy44MyAyMS4wNiAzMTYuNjIgNi42MVonIGNsaXAtcnVsZT0nZXZlbm9kZCcgc3R5bGU9J29wYWNpdHk6LjE1NCcvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0nYicgeDE9JzM3MycgeDI9JzE5OTUuNDQnIHkxPScxMTAwJyB5Mj0nMTE4LjAzJyBncmFkaWVudFVuaXRzPSd1c2VyU3BhY2VPblVzZSc+PHN0b3Agc3RvcC1jb2xvcj0nIzFkNGVkOCcvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzM4YmRmOCcvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSdhJyB4MT0nMTA3LjM3JyB4Mj0nMTEzMC42NicgeTE9JzE5OTMuMzUnIHkyPScxMDI2LjMxJyBncmFkaWVudFVuaXRzPSd1c2VyU3BhY2VPblVzZSc+PHN0b3Agc3RvcC1jb2xvcj0nIzI1NjNlYicvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzBlYTVlOScvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg==");
+    background-size: auto;
+    background-color: var(--mondays-in-it-dark);
+    background-position: -1700px bottom;
+    color: var(--white);
+    .event-title{
+        img{
+            height: $font-size-3;
+            max-width: 100%;
+        }
+    }
+    .tags{
+        .tag{
+            .tag-icon{
+                svg{
+                    stroke: var(--black);
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint(mobile_large) {
+    .event-init{
+        background-position: -2500px bottom;
+    }
+    .event{
+        .event-description{
+            width: 100%;
+        }
+        .tags{
+            grid-template-columns: auto;
+            margin-top: 16px;
+            gap: 8px;
+            .tag{
+                .tag-icon{
+                    width: 16px;
+                    height: 16px;
+                }
+            }
+        }
+    }
+}
+
+@include breakpoint(mobile_medium) {
+    .event{
+        padding: 24px;
+        .event-title{
+            margin-bottom: 16px;
+        }
+        .button-container{
+            margin-top: 32px;
+            width: 100%;
+            flex-direction: column;
+            gap: 32px;
+            button:nth-child(2){
+                float: left;
+            }
+        }
+    }
+}

@@ -1,0 +1,21 @@
+@use "@/styles/breakpoints" as *;
+
+.events{
+    background-color: var(--white);
+    padding: 120px 40px 60px 40px;
+    display: flex;
+    justify-content: center;
+    .events-inner{
+        max-width: 1080px;
+        min-width: 0px;
+        .events-title{
+            margin-bottom: 8px;
+        }
+    }
+}
+
+@include breakpoint(mobile_medium) {
+    .events{
+        padding: 120px 20px 60px 20px;
+    }
+}

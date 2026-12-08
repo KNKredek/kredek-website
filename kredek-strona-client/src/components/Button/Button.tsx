@@ -3,7 +3,7 @@ import CrayaonHead from "../../assets/crayon_head.svg?react";
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-    variant: "crayon" | "init";
+    variant: "crayon" | "init" | "mondays-in-it" | "cpc";
     children: ReactNode;
     link?: string;
 }
