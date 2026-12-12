@@ -1,5 +1,5 @@
 import './button.scss';
-import CrayaonHead from "../../assets/crayon_head.svg?react";
+import CrayonHead from "../../assets/crayon_head.svg?react";
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -10,7 +10,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 export default function Button({className, children, variant, link, onClick, ...rest}: ButtonProps){
     
-    const hasCrayonHead = () => variant == "crayon" ? <CrayaonHead/> : null; 
+    const hasCrayonHead = () => variant == "crayon" ? <CrayonHead/> : null;
 
     if(link){
         return (
