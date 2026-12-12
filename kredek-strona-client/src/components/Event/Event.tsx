@@ -9,7 +9,7 @@ export interface EventProps {
 
 export default function Event({event}: EventProps){
     return (
-        <div className={`event event-${event.variant}`} style={{"--event-font": `var(--${event.variant}-font)`, "--event-color": `var(--${event.variant})`} as CSSProperties}>
+        <div className={`event event-${event.variant}`} style={{"--event-font": `var(--${event.variant}-font)`} as CSSProperties}>
             <h2 className="event-title">
                 {event.title}
             </h2>

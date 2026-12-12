@@ -8,18 +8,19 @@ import Events from './views/Events/Events';
 
 function App() {
   return (
-      <BrowserRouter>
-        {/* Navbar */}
-        <Navbar/>
-        {/* Tutaj tworzymy nasze ścieżki. Ten fragment nie jest widoczny na stronie */}
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/events" element={<Events />} />
-          <Route path="/about" element={<AboutUs />} />
-        </Routes>
-        <Footer/>
-      </BrowserRouter>
-
+    <div className="app">
+        <BrowserRouter>
+          {/* Navbar */}
+          <Navbar/>
+          {/* Tutaj tworzymy nasze ścieżki. Ten fragment nie jest widoczny na stronie */}
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/events" element={<Events />} />
+            <Route path="/about" element={<AboutUs />} />
+          </Routes>
+          <Footer/>
+        </BrowserRouter>
+    </div>
   )
 }
 

@@ -56,6 +56,12 @@ caption, .caption{
     font-size: $font-size-6;
 }
 
+.app{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: space-between;
+}
 
 @include breakpoint(mobile_large) {
     html {

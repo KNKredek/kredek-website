@@ -35,7 +35,6 @@
                 width: 24px;
                 height: 24px;
                 padding: 8px;
-                background-color: var(--event-color);
             }
         }
     }
@@ -56,6 +55,7 @@
     .tags{
         .tag{
             .tag-icon{
+                background-color: var(--init);
                 svg{
                     stroke: var(--black);
                 }
@@ -79,6 +79,23 @@
     .tags{
         .tag{
             .tag-icon{
+                background-color: var(--mondays-in-it);
+                svg{
+                    stroke: var(--black);
+                }
+            }
+        }
+    }
+}
+
+.event-cpc{
+    background-image: url("cpc_bg.png");
+    background-size: auto;
+    color: var(--cpc-white);
+    .tags{
+        .tag{
+            .tag-icon{
+                background-color: var(--cpc-orange);
                 svg{
                     stroke: var(--black);
                 }
