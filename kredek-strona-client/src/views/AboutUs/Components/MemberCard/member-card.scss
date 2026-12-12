@@ -1,0 +1,111 @@
+@use "@/styles/variables" as *;
+@use "@/styles/breakpoints" as *;
+
+.member-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) 7rem;
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  max-width: 340px;
+  border-radius: 12px;
+  overflow: hidden;
+  color: var(--white);
+
+  .member-image {
+    grid-area: 1 / 1 / 3 / 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .member-info {
+    grid-area: 1 / 1 / 3 / 2;
+    align-self: end;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 1.25rem;
+    background-color: var(--secondary);
+
+    &::before {
+      content: "";
+      position: absolute;
+      bottom: calc(100% - 4px);
+      left: 0;
+      width: 100%;
+      height: 65px;
+      background-color: var(--secondary);
+      clip-path: polygon(100% 0%, 0% 90%, 0% 100%, 100% 100%);
+      pointer-events: none;
+    }
+  }
+
+  .member-name {
+    font-family: var(--title-font);
+    font-size: $font-size-4;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+
+  .member-role {
+    font-size: $font-size-5;
+    margin-top: 0.25rem;
+  }
+
+  .member-socials {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    min-height: 1.5rem;
+    flex-wrap: wrap;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      transition: opacity 0.2s ease;
+
+      img, svg {
+        width: 1.5rem;
+        height: 1.5rem;
+        object-fit: contain;
+      }
+
+      &:hover {
+        opacity: 0.65;
+      }
+
+      &:focus-visible {
+      outline: 2px solid var(--white);
+    }
+    }
+  }
+}
+
+@include breakpoint(mobile_large) {
+  .member-card {
+    .member-socials {
+      gap: 0.5rem;
+
+      a {
+        min-width: 44px;
+        min-height: 44px;
+
+        img, svg {
+          width: 28px;
+          height: 28px;
+        }
+      }
+    }
+  }
+}
