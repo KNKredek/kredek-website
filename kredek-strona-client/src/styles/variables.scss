@@ -11,6 +11,8 @@ body {
     --title-font: "Futura", sans-serif;
     --text-font: "Montserrat", sans-serif;
     --init-font: "Franklin", sans-serif;
+    --mondays-in-it-font: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --cpc-font: "Cascadia", sans-serif;
 
     --primary: #ff5e57;
     --dark-primary: #c62131;
@@ -18,7 +20,7 @@ body {
     --white: white;
     --black: black;
     --dark-secondary: #1b153a;
-    --init-yellow: #DBE64C;
+
     --black-op10: rgba(0,0,0,0.1);
     --black-op30: rgba(0,0,0,0.3);
     --black-op50: rgba(0,0,0,0.5);
@@ -27,5 +29,14 @@ body {
     --white-op30: rgba(255,255,255,0.3);
     --white-op50: rgba(255,255,255,0.5);
     --white-op70: rgba(255,255,255,0.7);
+
+    --init: #DBE64C;
+
+    --mondays-in-it: #38BDF8;
+    --mondays-in-it-yellow: #FEBf3D;
+    --mondays-in-it-dark:#0d1222;
+
+    --cpc-white: #F5F5F0;
+    --cpc-orange: #EB524A;
 }
 

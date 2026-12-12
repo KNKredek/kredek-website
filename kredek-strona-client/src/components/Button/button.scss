@@ -66,7 +66,7 @@
     color: var(--black);
     position: relative;
     z-index: 1;
-    background-color: var(--init-yellow);
+    background-color: var(--init);
     border: 4px solid var(--black);
     box-shadow: -16px -8px 0px var(--black);
     transform: translate(16px,8px);
@@ -78,6 +78,71 @@
     &:hover{
         box-shadow: 0px 0px 0px var(--black);
         transform: translate(0px,0px);
+    }
+}
+
+.variant-mondays-in-it{
+    all: unset;
+    cursor: pointer;
+    padding: 0.75rem 2rem;
+    border: 2px solid var(--mondays-in-it-yellow);
+    border-radius: 3.35544e+07px;
+    transition: all 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    .button-text{
+        display: flex;
+        justify-content: center;
+        font-weight: bold;
+    }
+    &:hover{
+        transform: translate(0px,0px);
+        background-color: var(--mondays-in-it-yellow);
+        color: var(--black);
+    }
+}
+
+.variant-cpc{
+    all: unset;
+    cursor: pointer;
+    padding: 4px;
+    border: 1px solid var(--cpc-orange);
+    border-radius: 50px;
+    transition: all 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: start;
+    position: relative;
+    overflow: hidden;
+    .button-text{
+        padding: 0.75rem 2rem;
+        background-color: var(--cpc-orange);
+        border-radius: 50px;
+        margin-right: 48px;
+        color: var(--black);
+        transition: all 0.3s;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        outline: 0px solid var(--cpc-orange);
+        outline-offset: -1px;
+    }
+    &::after{
+        content: "→";
+        color: var(--white);
+        position: absolute;
+        top: 50%;
+        transform: translate(0%,-50%);
+        right: 2px;
+        padding: 0.75rem;
+        font-size: $font-size-3;
+        transition: all 0.3s;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    &:hover{
+        .button-text{
+            outline: 64px solid var(--cpc-orange);
+        }
+        &::after{
+            color: var(--black);
+        }
     }
 }
 

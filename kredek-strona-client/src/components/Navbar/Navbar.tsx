@@ -18,8 +18,8 @@ export default function Navbar() {
                 <img src={Logo} alt="logo"/>
             </Link>
             <div className="nav-links">
-                <Link to="/kursy" 
-                    className={`nav-link ${location==='/kursy' && 'nav-active-link'}`}
+                <Link to="/events" 
+                    className={`nav-link ${location==='/events' && 'nav-active-link'}`}
                     >
                     Wydarzenia
                 </Link>
@@ -37,11 +37,11 @@ export default function Navbar() {
                     <Link to="/" className='nav-logo' onClick={closeMenu}>
                         <img src={Logo} alt="logo"/>
                     </Link>
-                    <Link to="/kursy" 
-                        className={`nav-link ${location==='/kursy' && 'nav-active-link'}`}
+                    <Link to="/events" 
+                        className={`nav-link ${location==='/events' && 'nav-active-link'}`}
                         onClick={closeMenu}
                         >
-                        Nasze kursy
+                        Wydarzenia
                     </Link>
                     <Link to="/about" 
                         className={`nav-link ${location==='/about' && 'nav-active-link'}`}
