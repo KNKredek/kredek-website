@@ -1,0 +1,34 @@
+.timeline{
+    display: flex;
+    flex-direction: column;
+    .lesson{
+        h3 {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            .circle {
+                min-width: 16px;
+                min-height: 16px;
+                border-radius: 16px;
+                background-color: var(--black);
+            }
+        }
+        .description {
+            border-left: 7px solid var(--black);
+            max-width: 600px;
+            padding: 12px 0px 12px 15px;
+            gap: 12px;
+            margin-left: 4px;
+            display: grid;
+            li{
+                margin-left: 18px;
+            }
+        }
+        &:last-child{
+            .description {
+                border-left: 7px solid transparent;
+                padding-left: 8px 0px 8px 15px;
+            }
+        }
+    }
+}

@@ -1,0 +1,97 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/variables" as *;
+
+.init {
+    margin-top: 72px;
+    color: var(--white);
+    .upper {
+        padding: 120px 0px 0px 0px;
+        background-image: url("init_bg.png");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .init-info{
+            width: 100%;
+            max-width: 1080px;
+            .init-title {
+                margin: 0px 40px;
+                font-family: var(--init-font);
+                width: min-content;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 32px;
+                font-size: $font-size-1;
+                &::after,&::before {
+                    content: "";
+                    width: $font-size-1 * 0.75;
+                    aspect-ratio: 1/1;
+                    background-image: url("square-wave.svg");
+                    background-size: 100%;
+                }
+            }
+            .description {
+                font-size: $font-size-4;
+                margin: 0px 40px 80px 40px;
+                max-width: 600px;
+                padding: 8px;
+            }
+        }
+        .triangle-container{
+            display: grid;
+            width: 100vw;
+            height: 400px;
+            transform: translate(0px, 1px);
+            .triangle-1 {
+                grid-area: 1/1/1/1;
+                background-color: var(--white);
+                clip-path: polygon(0% 100%, 50% 50%, 100% 100%);
+            }
+            .triangle-2 {
+                background-color: var(--white-op50);
+                grid-area: 1/1/1/1;
+                clip-path: polygon(100% 0%, 50% 50%, 100% 100%);
+            }
+        }
+        
+    }
+    .lower {
+        width: 100vw;
+        background-color: var(--white);
+        color: var(--black);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .agenda {
+            width: calc(100% - 80px);
+            max-width: 1080px;
+            padding: 120px 40px 60px 40px;
+            h2 {
+                margin-bottom: 16px;
+            }
+        }
+        .gallery{
+            width: calc(100% - 80px);
+            max-width: 1080px;
+            padding: 60px 40px 60px 40px;
+        }
+    }
+}
+
+.timeline{
+    .lesson{
+        .description {
+            border-left: 16px solid transparent !important;
+            border-image: url("border.png") 290 round;
+            margin-left: 0px !important;
+        }
+        &:last-child{
+            .description {
+                border-image: unset;
+            }
+        }
+    }
+}
+

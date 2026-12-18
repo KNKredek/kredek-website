@@ -6,6 +6,7 @@ import Linkedin from '../../assets/linkedin.svg';
 import Github from '../../assets/github.svg';
 
 import './footer.scss';
+import { Link } from 'react-router';
 
 export default function Footer() {
 
@@ -13,9 +14,9 @@ export default function Footer() {
         <footer className="footer">
             <div className="footer-top">
                 <div className="footer-left">
-                    <a>Home</a>
-                    <a>Nasze kursy</a>
-                    <a>Nasz zespół</a>
+                    <Link to={"/"}>Home</Link>
+                    <Link to={"/events"}>Nasze wydarzenia</Link>
+                    <Link to={"/about"}>Nasz zespół</Link>
                 </div>
                 <div className="footer-brand">
                     <img src={Logo} alt="logo kredek" />
